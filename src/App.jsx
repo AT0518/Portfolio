@@ -287,7 +287,7 @@ function App() {
                 ['MCA, AI & ML', 'Chandigarh University', '2025 - 2027 · Pursuing', 'CGPA 6.85'],
                 ['PG Diploma, Data Science & ML', 'CSJM University, Kanpur', '2021 - 2022', 'CGPA 6.8'],
                 ['B.Ed.', 'DBRAU Agra', '2021 - 2023', ''],
-                ['B.Sc. (Zoology, Botany, Chemistry)', 'Subharti University', '2015 - 2019', '70%'],
+                ['B.Sc. (Zoology, Botany, Chemistry)', 'Subharti University', '2015 - 2020', '70%'],
               ].map((item) => (
                 <article key={item[0]}><div className="timeline-dot"><GraduationCap size={16} /></div><div><p>{item[2]}</p><h3>{item[0]}</h3><span>{item[1]} {item[3] && `· ${item[3]}`}</span></div></article>
               ))}
